@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/inicio_icon"
+        android:title="Inicio" />
+
+    <item
+        android:id="@+id/nav_alerts"
+        android:icon="@drawable/escudo_icon"
+        android:title="Alertas" />
+
+    <item
+        android:id="@+id/nav_history"
+        android:icon="@drawable/ubicacion_icon"
+        android:title="Historial" />
+
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/user_icon"
+        android:title="Perfil" />
+
+</menu>

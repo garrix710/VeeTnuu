@@ -1,0 +1,17 @@
+<resources>
+    <!-- CREDENCIALES APLICATIVO-->
+    <string name="app_name">Ve‘eTnu’u</string>
+    <string name="developer">Abi Cano</string>
+    <string name="desarrollo">Desarrollado por</string>
+    <string name="version">Version 1.0.0</string>
+
+    <!-- LOGIN -->
+    <string name="lbl_leyenda">Aplicación de alerta y protección personal</string>
+    <string name="lbl_usuario">Usuario o correo</string>
+    <string name="txt_usuario">Ingrese usuario o correo</string>
+    <string name="lbl_password">Contraseña</string>
+    <string name="txt_password">Ingrese contraseña</string>
+    <string name="btn_ingresar">Ingresar</string>
+    <string name="lbl_crear_cuenta">No tienes cuenta?, Registrate!</string>
+
+</resources>
